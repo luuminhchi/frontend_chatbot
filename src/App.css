@@ -1,0 +1,4 @@
+/* App container fills full viewport — handled by index.css + Chatbot */
+.app-container {
+  height: 100dvh;
+}
